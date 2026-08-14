@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Check the current weather for popular cities." />
+    <title>Weather App</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="hero">
+        <p class="eyebrow">LIVE CONDITIONS</p>
+        <h1><span aria-hidden="true">☀</span> Weather App</h1>
+        <p>Check the current weather anywhere in a moment.</p>
+      </header>
+
+      <section class="search-panel" aria-label="Choose a city">
+        <label for="city-select">Select a city</label>
+        <div class="search-controls">
+          <select id="city-select" name="city">
+            <option value="">Choose a city</option>
+            <option value="New York">New York</option>
+            <option value="Los Angeles">Los Angeles</option>
+            <option value="Chicago">Chicago</option>
+            <option value="Paris">Paris</option>
+            <option value="Tokyo">Tokyo</option>
+            <option value="London">London</option>
+          </select>
+          <button id="get-weather-btn" type="button">Get weather <span aria-hidden="true">→</span></button>
+        </div>
+        <button id="location-btn" class="location-btn" type="button">◎ Use my current location</button>
+        <p id="status-message" class="status-message" role="status" aria-live="polite">Choose a city to get started.</p>
+      </section>
+
+      <section id="weather-card" class="weather-card" aria-live="polite" hidden>
+        <div class="weather-overview">
+          <div>
+            <p class="location-label">CURRENT WEATHER</p>
+            <h2 id="location">—</h2>
+            <p id="weather-main" class="condition">—</p>
+          </div>
+          <div class="icon-wrap">
+            <img id="weather-icon" src="" alt="" />
+          </div>
+        </div>
+        <div class="temperature-row">
+          <p><span id="main-temperature">—</span><sup>°C</sup></p>
+          <span class="temperature-note">Now</span>
+        </div>
+        <dl class="weather-details">
+          <div><dt>Feels like</dt><dd><span id="feels-like">—</span>°C</dd></div>
+          <div><dt>Humidity</dt><dd><span id="humidity">—</span>%</dd></div>
+          <div><dt>Wind</dt><dd><span id="wind">—</span> km/h</dd></div>
+          <div><dt>Wind gust</dt><dd><span id="wind-gust">—</span> km/h</dd></div>
+        </dl>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
